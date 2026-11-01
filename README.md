@@ -1,50 +1,119 @@
-<h1 align="center">Hi 👋, I'm Jayesh Singh</h1>
-<h3 align="center">A passionate Data Analyst from India</h3>
+# Hi, I'm Jayesh Singh 👋
 
-<img align="right" alt="Coding" width="500" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif">
+### MBA Candidate | Operations & Supply Chain | Business & Technology
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jayesh262002&label=Profile%20views&color=0e75b6&style=flat" alt="jayesh262002" /> </p>
-
-🌱 I’m currently learning **🤖 Deep Learning**
-
-📫 How to reach me **📧 jayeshsingh9b@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/jayesh-singh-raghuvanshi-913234237/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/jayesh-singh-913234237/" height="30" width="40" /></a>
-<a href="https://www.kaggle.com/rajputup" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="rajput_up" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/r-project/r-project-icon.svg" alt="r" width="40" height="40"/> 
+<p align="center">
+  <a href="https://jayesh-singh-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
-  </a> 
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> 
-  </a> 
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.ibm.com/products/spss-statistics" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/ibm/ibm-icon.svg" alt="ibm-spss" width="40" height="40"/> 
-  </a> 
+  <a href="https://www.linkedin.com/in/jayesh-singh-raghuvanshi-913234237/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/JAYESH262002">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jayesh262002&show_icons=true&locale=en&layout=compact" alt="jayesh262002" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jayesh262002&show_icons=true&locale=en" alt="jayesh262002" /></p>
+## About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jayesh262002&" alt="jayesh262002" /></p>
+I'm **Jayesh Singh**, an MBA candidate at Lovely Professional University, specialising in **Operations & Logistics**, with an academic background in Computer Science Engineering.
+
+My interests lie in understanding how businesses operate, scale and create value through efficient processes, supply chains and strategic decision-making.
+
+Having explored both technology and business, I'm particularly interested in connecting analytical thinking with real-world operational challenges.
+
+I believe effective management is not just about making decisions, but about understanding the systems, people and processes behind them.
+
+## Professional Interests
+
+| Area | Focus |
+|---|---|
+| Operations Management | Process improvement, operational efficiency and execution |
+| Supply Chain Management | Supply chain strategy, planning and coordination |
+| Logistics & Distribution | Distribution networks, inventory flow and replenishment |
+| Procurement & Sourcing | Vendor management, supplier relationships and negotiations |
+| Product Management | Problem-solving, product thinking and customer value |
+| Business Analytics | Data-driven decisions and business performance |
+
+## Experience
+
+**CavinKare**  
+*Sales Representative · FMCG & Retail*
+
+Exposure to FMCG sales, retail distribution, territory management and market-level execution.
+
+**Only Solar**  
+*Co-Founder & Business Head*
+
+Exposure to business operations, sourcing, supplier coordination and commercial activities.
+
+## Education
+
+**Master of Business Administration (MBA)**  
+Lovely Professional University  
+Specialisation: Operations & Logistics  
+2026 – 2028 · Pursuing
+
+**Bachelor of Technology (B.Tech)**  
+Computer Science Engineering  
+Lovely Professional University  
+Graduated: 2024
+
+## Technical Background
+
+My engineering background gives me an additional perspective on business problems, particularly where technology, data and operational processes intersect.
+
+**Programming & Data**
+- Python
+- SQL / MySQL
+- R
+
+**Analytics & Tools**
+- IBM SPSS
+- Scikit-learn
+- Seaborn
+- Git & GitHub
+
+## What I'm Currently Focusing On
+
+- Building a strong foundation in Operations and Supply Chain Management.
+- Understanding procurement, inventory management and logistics.
+- Developing analytical and problem-solving capabilities.
+- Exploring ERP systems and business process management.
+- Applying technology and data to practical business problems.
+- Building industry-relevant projects alongside my MBA.
+
+## Projects & Learning
+
+I use GitHub to document my learning, experiment with ideas and build practical projects.
+
+My focus is gradually expanding towards:
+
+- Operations and supply chain analysis.
+- Inventory and procurement management.
+- Business analytics and reporting.
+- Process improvement and operational planning.
+- Technology-enabled business solutions.
+
+## Let's Connect
+
+I'm always interested in connecting with professionals, students and industry practitioners working across operations, supply chain, logistics, procurement, product management and business technology.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/jayesh-singh-raghuvanshi-913234237/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://jayesh-singh-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Bridging technology, business and operations.</i>
+  <br/><br/>
+  © Jayesh Singh
+</p>
