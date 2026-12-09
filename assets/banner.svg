@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 236" width="860" height="236" role="img" aria-label="Jayesh Singh — Operations, Retail Distribution &amp; Structured Systems">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B101B" />
+      <stop offset="55%" stop-color="#111A2E" />
+      <stop offset="100%" stop-color="#16223B" />
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0.82" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coralGlow" cx="0.14" cy="0.88" r="0.5">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="860" height="236" rx="18" fill="url(#bgGrad)" />
+  <rect width="860" height="236" rx="18" fill="url(#grid)" />
+  <rect width="860" height="236" rx="18" fill="url(#blueGlow)" />
+  <rect width="860" height="236" rx="18" fill="url(#coralGlow)" />
+  <rect x="0.75" y="0.75" width="858.5" height="234.5" rx="17.25" fill="none" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- Subtle Wave Accent Lines -->
+  <path d="M0 194 C 190 158, 360 220, 560 178 S 760 144, 860 172" fill="none" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="1.5" />
+  <path d="M0 206 C 210 174, 410 232, 620 192 S 790 162, 860 184" fill="none" stroke="#FB923C" stroke-opacity="0.18" stroke-width="1.2" />
+
+  <!-- Status Pill -->
+  <rect x="38" y="34" width="356" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1" />
+  <circle cx="54" cy="47" r="4" fill="#34D399" />
+  <text x="66" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#CBD5E1">PHAGWARA, INDIA  ·  OPERATIONS &amp; ANALYTICS</text>
+
+  <!-- Main Name & Subtitle -->
+  <text x="38" y="108" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Jayesh Singh</text>
+  <text x="38" y="140" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8">Operations, <tspan fill="#FB923C" font-style="italic" font-family="Georgia, serif" font-size="19">retail distribution</tspan> &amp; structured systems.</text>
+
+  <!-- Bottom Highlight Chips -->
+  <rect x="38" y="168" width="154" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#3B82F6" stroke-opacity="0.4" />
+  <text x="52" y="188" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0"><tspan fill="#60A5FA">~₹60K</tspan> · Bloom LPU</text>
+
+  <rect x="204" y="168" width="194" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#334155" />
+  <text x="218" y="188" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0"><tspan fill="#60A5FA">~300 Outlets</tspan> · CavinKare</text>
+
+  <rect x="410" y="168" width="194" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#334155" />
+  <text x="424" y="188" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">BTech CS &apos;24 + MBA &apos;26–28</text>
+
+  <!-- Monogram Medallion on Right -->
+  <g transform="translate(744, 58)">
+    <circle cx="44" cy="44" r="42" fill="#0F172A" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5" />
+    <circle cx="44" cy="44" r="34" fill="none" stroke="#94A3B8" stroke-opacity="0.16" stroke-dasharray="3 4" />
+    <text x="42" y="54" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="30" fill="#F8FAFC">JS</text>
+    <circle cx="72" cy="18" r="5" fill="#EA580C" />
+    <circle cx="16" cy="18" r="3.2" fill="#60A5FA" />
+  </g>
+</svg>

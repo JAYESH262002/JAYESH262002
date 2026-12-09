@@ -1,281 +1,108 @@
-<!-- ====================================================== -->
-<!-- JAYESH SINGH | GITHUB PROFILE README                   -->
-<!-- Design: Midnight Navy + Teal                           -->
-<!-- Theme: MBA | Operations | Supply Chain | Technology    -->
-<!-- ====================================================== -->
-
-
-<!-- ================= ANIMATED HEADER =================== -->
-<!-- Capsule Render generates the animated wave banner.
-     Change the gradient colours, height, name or subtitle
-     using the URL parameters below. -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=220&section=header&text=JAYESH%20SINGH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=OPERATIONS%20%7C%20SUPPLY%20CHAIN%20%7C%20BUSINESS%20TECHNOLOGY&descSize=15&descAlignY=60&animation=fadeIn" />
-
-
-<!-- ================= TYPING ANIMATION ================== -->
-<!-- readme-typing-svg displays rotating professional headlines.
-     Add or change text after the lines= parameter.
-     Use + instead of spaces in the URL. -->
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=0F766E&center=true&vCenter=true&width=700&height=45&lines=MBA+Candidate;Operations+%26+Supply+Chain;Business+%26+Technology;Bridging+Technology+with+Business" alt="Typing headline" />
+  <img src="./assets/banner.svg" alt="Jayesh Singh — Operations, Retail Distribution & Structured Systems" width="100%" />
 </p>
-
-
-<!-- ================= SOCIAL BADGES ===================== -->
-<!-- These buttons connect visitors to your portfolio,
-     LinkedIn and GitHub profile. -->
 
 <p align="center">
   <a href="https://jayesh-singh-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20Website-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/jayesh-singh-raghuvanshi-913234237/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/jsingh26">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/JAYESH262002">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://github.com/JAYESH262002?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-View%20Public-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
-
-
-<!-- ================= PROFILE VIEW COUNTER =============== -->
-<!-- Displays the number of profile visits.
-     This is provided by an external badge service. -->
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JAYESH262002&label=PROFILE%20VIEWS&color=0F766E&style=flat-square" alt="Profile views"/>
 </p>
 
 ---
 
-<!-- ================= ABOUT ME =========================== -->
+### About Me
 
-## 👋 About Me
-
-I'm **Jayesh Singh**, an MBA candidate at Lovely Professional University, specialising in **Operations & Logistics**, with an academic background in Computer Science Engineering.
-
-My interests lie in understanding how businesses operate, scale and create value through efficient processes, supply chains and strategic decision-making.
-
-Having explored both technology and business, I enjoy looking at problems from different perspectives — combining analytical thinking, business understanding and operational execution.
-
-**My professional direction:** Building the ability to connect business strategy with effective operations and technology.
-
----
-
-<!-- ================= AREAS OF INTEREST ================= -->
-<!-- HTML table creates a clean two-column card-like layout.
-     Edit the headings and descriptions to update your interests. -->
-
-## 🎯 Areas of Interest
+Computer Science engineer (**BTech CSE &apos;24**) pursuing an **MBA in Operations (2026–2028)** at **Lovely Professional University**. Combines frontline FMCG field distribution at **CavinKare** and end-to-end campus commercial execution with **Bloom** alongside structured analytical tooling (**Excel**, **SQL**, **Python &amp; Pandas**, and foundational **Power BI**).
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>⚙️ Operations Management</h3>
-      Process improvement, operational efficiency and execution.
-    </td>
-    <td width="50%">
-      <h3>🔗 Supply Chain</h3>
-      Supply chain planning, coordination and management.
-    </td>
+    <td width="25%" align="center"><strong>~₹60,000</strong><br/><sub>Bloom · BrandSell Revenue</sub></td>
+    <td width="25%" align="center"><strong>~50 / Day</strong><br/><sub>6 Beats · ~300 Stores Covered</sub></td>
+    <td width="25%" align="center"><strong>BTech + MBA</strong><br/><sub>CSE &apos;24 · MBA Ops &apos;26–28</sub></td>
+    <td width="25%" align="center"><strong>Data &amp; Ops</strong><br/><sub>Python/Pandas · SQL · Excel · BI</sub></td>
   </tr>
+</table>
+
+---
+
+### Experience
+
+- **Bloom — BrandSell Initiative (LPU)** · *2026*
+  Built and operated a campus commercial venture generating approximately **₹60,000** in revenue, fulfilling an institutional order of customised notebooks and seed pens for LPU&apos;s **Vision NXT 2026** conference.
+- **Sales Representative — CavinKare (Mumbai)** · *Oct 2025 – Feb 2026*
+  Covered **~50 outlets daily** across **6 beats** (~300 distinct general trade stores, supermarkets, and distributors in the Andheri–Bandra corridor), supporting primary/secondary sales, outlet replenishment, new account onboarding, and competitor insights.
+
+---
+
+### Education & Verified Credentials
+
+<table>
   <tr>
-    <td width="50%">
-      <h3>🚚 Logistics & Distribution</h3>
-      Inventory flow, distribution networks and replenishment.
+    <td width="50%" valign="top">
+      <h4>🎓 Education</h4>
+      <ul>
+        <li><strong>MBA, Operations</strong> (2026–2028 · Pursuing)<br/><sub>Lovely Professional University</sub></li>
+        <li><strong>BTech, Computer Science Engineering</strong> (2024)<br/><sub>Lovely Professional University</sub></li>
+      </ul>
     </td>
-    <td width="50%">
-      <h3>🤝 Procurement & Sourcing</h3>
-      Supplier relationships, sourcing and negotiations.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📊 Business Analytics</h3>
-      Data-driven decisions and business performance.
-    </td>
-    <td width="50%">
-      <h3>💡 Business & Technology</h3>
-      Technology-enabled processes and problem-solving.
+    <td width="50%" valign="top">
+      <h4>📜 Certifications</h4>
+      <ul>
+        <li><strong>Data Analysis with Python and Pandas</strong> · Dec 2026<br/><sub>LinkedIn Learning · 13h 32m</sub></li>
+        <li><strong>Agentic AI</strong> · Nov 2026<br/><sub>Ernst &amp; Young Associates LLP · Cert. LE5RK2AIQXFP6</sub></li>
+        <li><strong>Social Media Marketing Trends</strong> · Nov 2026<br/><sub>LinkedIn Learning</sub></li>
+        <li><strong>AI in Spreadsheets</strong> · Oct 2026<br/><sub>Ernst &amp; Young Associates LLP · Cert. YKV48CR8ISLV3</sub></li>
+      </ul>
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- ================= PROFESSIONAL EXPERIENCE =========== -->
+### Featured Repositories
 
-## 💼 Professional Experience
-
-**CavinKare**
-
-`Sales Representative` · FMCG & Retail
-
-Exposure to FMCG sales, retail distribution, territory management and market-level execution.
-
-**Only Solar**
-
-`Co-Founder & Business Head`
-
-Exposure to business operations, sourcing, supplier coordination and commercial activities.
-
----
-
-<!-- ================= EDUCATION ========================= -->
-
-## 🎓 Education
-
-**Master of Business Administration (MBA)**
-
-Lovely Professional University
-
-Specialisation: Operations & Logistics
-
-`2026 – 2028` · Pursuing
-
-**Bachelor of Technology (B.Tech)**
-
-Computer Science Engineering
-
-Lovely Professional University
-
-`Graduated 2024`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JAYESH262002/portfolio"><strong>portfolio</strong></a><br/>
+      <sub>Interactive personal portfolio built with vanilla HTML, CSS, JavaScript, Canvas chronometer, and dynamic resume delivery.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JAYESH262002/college_portfolio"><strong>college_portfolio</strong></a><br/>
+      <sub>Earlier academic portfolio archive &amp; initial edition.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JAYESH262002/aashima"><strong>aashima</strong></a><br/>
+      <sub>Web frontend project repository.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JAYESH262002/any-am"><strong>any-am</strong></a><br/>
+      <sub>Web frontend project repository.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<!-- ================= TECHNICAL BACKGROUND =============== -->
-<!-- skillicons.dev generates technology icons automatically.
-     Add or remove technologies in the i= parameter.
-     Example: i=python,mysql,git,github -->
-
-## 🛠️ Technical Background
-
-My engineering background gives me an additional perspective on business challenges, particularly where data, technology and operational processes intersect.
+### Core Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,r,git,github" alt="Technical tools" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Tools & Technologies" />
 </p>
-
-<!-- Expandable dropdown: Keeps the main profile clean.
-     Visitors can click to explore your broader technical background. -->
-
-<details>
-  <summary><strong>Explore my broader technical background</strong></summary>
-
-  <br/>
-
-  - **Programming:** Python, R
-  - **Databases:** MySQL
-  - **Data Science:** Scikit-learn, Seaborn
-  - **Machine Learning:** TensorFlow
-  - **Computer Vision:** OpenCV
-  - **Analytics:** IBM SPSS
-  - **Version Control:** Git and GitHub
-
-</details>
-
----
-
-<!-- ================= CURRENT FOCUS ====================== -->
-
-## 🚀 Current Focus
-
-- Strengthening my foundation in Operations and Supply Chain Management.
-- Learning procurement, inventory and logistics management.
-- Developing analytical and problem-solving capabilities.
-- Exploring ERP systems and business process management.
-- Building practical projects related to business operations.
-- Connecting technology with real-world business challenges.
-
----
-
-<!-- ================= GITHUB STATISTICS ================== -->
-<!-- GitHub Readme Stats generates dynamic profile statistics.
-     Theme=transparent keeps the cards compatible with GitHub
-     light and dark modes.
-     These are externally hosted images, not locally generated files. -->
-
-## 📈 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JAYESH262002&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JAYESH262002&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages"/>
+  <strong>Operations:</strong> Route Planning · Territory Coverage · Inventory Replenishment · Order Fulfillment · Pricing &amp; GTM<br/>
+  <strong>Analytics:</strong> Microsoft Excel · SQL · Python &amp; Pandas · Power BI (foundational)
 </p>
-
----
-
-<!-- ================= CONNECT WITH ME =================== -->
-
-## 🤝 Let's Connect
-
-Always open to connecting with people interested in operations, supply chain, logistics, procurement, business strategy and technology.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jayesh-singh-raghuvanshi-913234237/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://jayesh-singh-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://github.com/JAYESH262002">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <img src="./assets/footer.svg" alt="Operations · Retail Distribution · Structured Systems" width="100%" />
 </p>
-
-
-<!-- ================= CLOSING MESSAGE =================== -->
-
-<p align="center">
-  <i>"Bridging technology, business and operations."</i>
-</p>
-
-
-<!-- ================= ANIMATED FOOTER =================== -->
-<!-- Second Capsule Render banner closes the profile.
-     Change its colours or height independently from the header. -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:0F172A&height=110&section=footer" />
-
-
-<!-- ====================================================== -->
-<!--                 CUSTOMIZATION GUIDE                   -->
-<!-- ====================================================== -->
-
-<!--
-1. HEADER ANIMATION
-   Service: capsule-render.vercel.app
-   Controls: type, color, height, fontSize, animation.
-
-2. TYPING ANIMATION
-   Service: readme-typing-svg.demolab.com
-   Controls: font, size, color, pause, width, lines.
-
-3. SOCIAL BADGES
-   Service: shields.io
-   Controls: label, colour, logo, style.
-
-4. PROFILE VIEWS
-   Service: komarev.com/ghpvc
-   Controls: username, label, colour, style.
-
-5. TECHNOLOGY ICONS
-   Service: skillicons.dev
-   Controls: i=python,mysql,r,git,github.
-
-6. GITHUB STATISTICS
-   Service: github-readme-stats.vercel.app
-   Controls: username, theme, layout, card settings.
-
-7. EDITING
-   Everything between HTML comments can be edited.
-   HTML comments are invisible in the rendered GitHub README.
-
-8. PRIVACY
-   No email address is displayed in this profile.
-
--->
-<!-- ====================================================== -->
-<!--                    END OF README                       -->
-<!-- ====================================================== -->
